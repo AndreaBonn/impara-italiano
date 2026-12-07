@@ -263,7 +263,7 @@ LINGUAI.addStrings("pl", {
         p: "<strong>Un</strong> przed spółgłoską i samogłoską (<em>un libro</em>, <em>un amico</em> — bez apostrofu!), <strong>uno</strong> tam, gdzie byłoby <em>lo</em> (<em>uno studente</em>), <strong>una</strong> dla żeńskiego, <strong>un'</strong> przed żeńską samogłoską (<em>un'amica</em>)."
       },
       {
-        trap: "<b>un amico</b> (bez apostrofu, męski) kontra <b>un'amica</b> (z apostrofem, żeński). Apostrof jest tu jedyną różnicą w piśmie i to on niesie informację o rodzaju."
+        trap: "<b>un amico</b> (bez apostrofu, męski) kontra <b>un'amica</b> (z apostrofem, żeński). W mowie oba rodzajniki brzmią tak samo; w piśmie to apostrof pokazuje, że rodzajnik jest żeński, a „un amica” albo „un'amico” to klasyczny błąd."
       }
     ],
     grammar: {

@@ -263,7 +263,7 @@ LINGUAI.addStrings("es", {
         p: "<strong>Un</strong> ante consonante y ante vocal (<em>un libro</em>, <em>un amico</em>, ¡sin apóstrofo!), <strong>uno</strong> allí donde iría <em>lo</em> (<em>uno studente</em>), <strong>una</strong> para el femenino, <strong>un'</strong> ante vocal femenina (<em>un'amica</em>)."
       },
       {
-        trap: "<b>un amico</b> (sin apóstrofo, un chico) frente a <b>un'amica</b> (con apóstrofo, una chica). Por escrito el apóstrofo es la única diferencia y lleva encima todo el género. El español distingue amigo/amiga con la vocal, así que aquí no hay costumbre en la que apoyarse."
+        trap: "<b>un amico</b> (sin apóstrofo, un chico) frente a <b>un'amica</b> (con apóstrofo, una chica). En la lengua hablada los dos artículos suenan igual; por escrito el apóstrofo marca el artículo femenino, y «un amica» o «un'amico» es el error clásico. El español cambia el artículo entero (un/una); el italiano solo añade el apóstrofo."
       }
     ],
     grammar: {

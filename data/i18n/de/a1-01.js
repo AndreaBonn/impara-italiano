@@ -263,7 +263,7 @@ LINGUAI.addStrings("de", {
         p: "<strong>Un</strong> vor Konsonant und vor Vokal (<em>un libro</em>, <em>un amico</em> — ohne Apostroph!), <strong>uno</strong> überall dort, wo <em>lo</em> stünde (<em>uno studente</em>), <strong>una</strong> im Femininum, <strong>un'</strong> vor femininem Vokal (<em>un'amica</em>)."
       },
       {
-        trap: "<b>un amico</b> (ohne Apostroph, ein Mann) gegen <b>un'amica</b> (mit Apostroph, eine Frau). Schriftlich ist der Apostroph der einzige Unterschied, und er trägt das Genus. Deutsch unterscheidet Freund und Freundin am Wort selbst — hier hängt alles an einem Zeichen."
+        trap: "<b>un amico</b> (ohne Apostroph, ein Mann) gegen <b>un'amica</b> (mit Apostroph, eine Frau). Gesprochen klingen beide Artikel gleich; schriftlich zeigt der Apostroph den weiblichen Artikel an, und „un amica“ oder „un'amico“ ist der klassische Fehler. Das Deutsche wechselt den ganzen Artikel (ein/eine); das Italienische setzt nur einen Apostroph."
       }
     ],
     grammar: {

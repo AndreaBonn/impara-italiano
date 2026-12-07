@@ -263,7 +263,7 @@ LINGUAI.addStrings("fr", {
         p: "<strong>Un</strong> devant consonne et devant voyelle (<em>un libro</em>, <em>un amico</em> — sans apostrophe !), <strong>uno</strong> partout où irait <em>lo</em> (<em>uno studente</em>), <strong>una</strong> au féminin, <strong>un'</strong> devant une voyelle féminine (<em>un'amica</em>)."
       },
       {
-        trap: "<b>un amico</b> (sans apostrophe, un garçon) contre <b>un'amica</b> (avec, une fille). À l'écrit, l'apostrophe est la seule différence et c'est elle qui porte le genre. « Un ami » et « une amie » se distinguent en français par l'article lui-même : ici, tout tient à un signe."
+        trap: "<b>un amico</b> (sans apostrophe, un garçon) contre <b>un'amica</b> (avec, une fille). À l'oral, les deux articles se prononcent pareil ; à l'écrit, c'est l'apostrophe qui marque l'article féminin, et « un amica » ou « un'amico » est la faute classique. Le français change l'article entier (un/une) ; l'italien ajoute seulement l'apostrophe."
       }
     ],
     grammar: {

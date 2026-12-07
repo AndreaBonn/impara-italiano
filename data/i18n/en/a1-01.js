@@ -263,7 +263,7 @@ LINGUAI.addStrings("en", {
         p: "<strong>Un</strong> before a consonant and before a vowel (<em>un libro</em>, <em>un amico</em> — no apostrophe!), <strong>uno</strong> wherever <em>lo</em> would go (<em>uno studente</em>), <strong>una</strong> for the feminine, <strong>un'</strong> before a feminine vowel (<em>un'amica</em>)."
       },
       {
-        trap: "<b>un amico</b> (no apostrophe, a man) versus <b>un'amica</b> (with one, a woman). In writing the apostrophe is the only difference, and it is carrying the gender. English \"a friend\" tells you nothing, so there is no habit here to fall back on."
+        trap: "<b>un amico</b> (no apostrophe, a man) versus <b>un'amica</b> (with one, a woman). Spoken, the two articles sound the same; in writing the apostrophe is what marks the article as feminine, and \"un amica\" or \"un'amico\" is the classic mistake. English \"a friend\" tells you nothing, so there is no habit here to fall back on."
       }
     ],
     grammar: {

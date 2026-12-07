@@ -43,7 +43,7 @@ LINGUAI.addStrings("es", {
     contrast: "El español tiene una sola e y cae más o menos entre las dos italianas, así que oyes ambas como la misma. Es el punto más difícil de esta sección y el menos costoso al fallar: una e equivocada suele salvarla el contexto, una consonante de duración equivocada no.",
     pairs: [
       { glossA: "melocotón", glossB: "pesca" },
-      { glossA: "hacha", glossB: "acepta" }
+      { glossA: "acepta", glossB: "hacha" }
     ]
   },
 

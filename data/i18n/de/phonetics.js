@@ -43,7 +43,7 @@ LINGUAI.addStrings("de", {
     contrast: "Auch das hast du schon: das e in <i>Bett</i> gegen das in <i>Beet</i>. Beide Laute sind in deinem Mund, neu ist nur, dass die Wahl zwischen ihnen etwas bedeutet. Es ist der schwierigste Punkt dieses Kapitels und der folgenloseste: ein falsches e rettet meist der Zusammenhang, eine falsche Konsonantenlänge nicht.",
     pairs: [
       { glossA: "Pfirsich", glossB: "das Fischen" },
-      { glossA: "Beil", glossB: "er/sie nimmt an" }
+      { glossA: "er/sie nimmt an", glossB: "Beil" }
     ]
   },
 

@@ -44,7 +44,7 @@ LINGUAI.addStrings("pl", {
     contrast: "Polskie „e” jest jedno i leży mniej więcej pomiędzy włoskim otwartym a zamkniętym, więc obie wersje słyszysz jako to samo. To najtrudniejsza z par w tym dziale i najmniej kosztowna w pomyłce: pomylone „e” zwykle rozejdzie się po kontekście, podczas gdy pomylona długość spółgłoski nie.",
     pairs: [
       { glossA: "brzoskwinia", glossB: "połów, wędkowanie" },
-      { glossA: "siekiera", glossB: "przyjmuje, akceptuje" }
+      { glossA: "przyjmuje, akceptuje", glossB: "siekiera" }
     ]
   },
 

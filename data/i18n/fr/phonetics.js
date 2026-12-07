@@ -44,7 +44,7 @@ LINGUAI.addStrings("fr", {
     contrast: "Ici tu es en terrain connu : le français oppose déjà <i>é</i> et <i>è</i>, <i>pré</i> et <i>près</i>. Les deux sons sont dans ta bouche, il ne reste qu'à écouter lequel tu entends. C'est la partie la plus facile de cette section pour un francophone, et de loin.",
     pairs: [
       { glossA: "pêche (le fruit)", glossB: "la pêche (l'activité)" },
-      { glossA: "hache", glossB: "il/elle accepte" }
+      { glossA: "il/elle accepte", glossB: "hache" }
     ]
   },
 

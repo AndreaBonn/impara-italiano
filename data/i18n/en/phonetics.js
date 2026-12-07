@@ -44,7 +44,7 @@ LINGUAI.addStrings("en", {
     contrast: "English has both sounds — the vowel of <i>bed</i> and the one starting <i>they</i> — so you can make them; what you have never done is treat the choice as meaningful. That is the whole task here. It is also the least costly mistake in this section: a wrong e usually survives the context, while a wrong consonant length does not.",
     pairs: [
       { glossA: "peach", glossB: "fishing" },
-      { glossA: "axe", glossB: "he/she accepts" }
+      { glossA: "he/she accepts", glossB: "axe" }
     ]
   },
 

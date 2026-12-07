@@ -119,7 +119,7 @@ LINGUAI.addStrings("pl", {
         p: "<em>Una volta finita la riunione…</em>, <em>Appena arrivati…</em>, <em>Terminati i lavori…</em>. Dodanie <em>una volta</em> albo <em>appena</em> uściśla relację czasową i brzmi bardziej naturalnie w tekście."
       },
       {
-        trap: "Konstrukcja absolutna wymaga, żeby jej podmiot był <b>inny</b> niż podmiot zdania głównego albo żeby był to dopełnienie. Zdanie <em>Finito il lavoro, sono uscito</em> jest poprawne, bo <em>il lavoro</em> nie jest podmiotem zdania głównego."
+        trap: "Przy czasowniku przechodnim rzeczownik w konstrukcji absolutnej to <b>dopełnienie</b>, nie podmiot: <em>Finito il lavoro, sono uscito</em> (to ja skończyłem, <em>il lavoro</em> zostało skończone). Przy nieprzechodnim podmiot może być ten sam co w zdaniu głównym: <em>Arrivati a casa, abbiamo cenato</em>. Imiesłów zawsze zgadza się z tym rzeczownikiem."
       }
     ],
     grammar: {

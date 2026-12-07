@@ -119,7 +119,7 @@ LINGUAI.addStrings("en", {
         p: "<em>Una volta finita la riunione…</em>, <em>Appena arrivati…</em>, <em>Terminati i lavori…</em>. Adding <em>una volta</em> or <em>appena</em> pins down the time relation and reads more naturally."
       },
       {
-        trap: "The absolute construction requires its subject to be <b>different</b> from the subject of the main clause, or to be an object. <em>Finito il lavoro, sono uscito</em> is fine, because <em>il lavoro</em> is not the subject of the main clause."
+        trap: "With a transitive verb, the noun in the absolute construction is the <b>object</b>, not the subject: <em>Finito il lavoro, sono uscito</em> (I finished; <em>il lavoro</em> is what got finished). With an intransitive verb the subject can be the same as in the main clause: <em>Arrivati a casa, abbiamo cenato</em>. The participle always agrees with that noun."
       }
     ],
     grammar: {

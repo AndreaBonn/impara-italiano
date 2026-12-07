@@ -125,7 +125,7 @@ LINGUAI.addStrings("de", {
         p: "<em>Una volta finita la riunione…</em>, <em>Appena arrivati…</em>, <em>Terminati i lavori…</em>. <em>Una volta</em> oder <em>appena</em> hinzuzufügen legt das Zeitverhältnis fest und klingt natürlicher, wie dein „sobald die Sitzung beendet war\"."
       },
       {
-        trap: "Die absolute Konstruktion verlangt, dass ihr Subjekt <b>verschieden</b> vom Subjekt des Hauptsatzes ist oder dessen Objekt. <em>Finito il lavoro, sono uscito</em> geht, weil <em>il lavoro</em> nicht das Subjekt des Hauptsatzes ist."
+        trap: "Bei transitiven Verben ist das Nomen der absoluten Konstruktion das <b>Objekt</b>, nicht das Subjekt: <em>Finito il lavoro, sono uscito</em> (ich habe beendet; <em>il lavoro</em> ist das, was beendet wurde). Bei intransitiven Verben kann das Subjekt dasselbe sein wie im Hauptsatz: <em>Arrivati a casa, abbiamo cenato</em>. Das Partizip richtet sich immer nach diesem Nomen."
       }
     ],
     grammar: {

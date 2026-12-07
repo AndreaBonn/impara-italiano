@@ -125,7 +125,7 @@ LINGUAI.addStrings("es", {
         p: "<em>Una volta finita la riunione…</em>, <em>Appena arrivati…</em>, <em>Terminati i lavori…</em>. Añadir <em>una volta</em> o <em>appena</em> fija la relación temporal y suena más natural, igual que tu «una vez terminada»."
       },
       {
-        trap: "La construcción absoluta exige que su sujeto sea <b>distinto</b> del sujeto de la principal, o que sea un objeto. <em>Finito il lavoro, sono uscito</em> vale, porque <em>il lavoro</em> no es el sujeto de la principal."
+        trap: "Con verbo transitivo, el nombre de la construcción absoluta es el <b>objeto</b>, no el sujeto: <em>Finito il lavoro, sono uscito</em> (terminé yo; <em>il lavoro</em> es lo terminado). Con intransitivo, el sujeto puede ser el mismo de la principal: <em>Arrivati a casa, abbiamo cenato</em>. El participio concuerda siempre con ese nombre."
       }
     ],
     grammar: {

@@ -125,7 +125,7 @@ LINGUAI.addStrings("fr", {
         p: "<em>Una volta finita la riunione…</em>, <em>Appena arrivati…</em>, <em>Terminati i lavori…</em>. Ajouter <em>una volta</em> ou <em>appena</em> fixe la relation temporelle et sonne plus naturel, comme ton « une fois la réunion terminée »."
       },
       {
-        trap: "La construction absolue exige que son sujet soit <b>différent</b> de celui de la principale, ou qu'il en soit l'objet. <em>Finito il lavoro, sono uscito</em> est correct, parce que <em>il lavoro</em> n'est pas le sujet de la principale."
+        trap: "Avec un verbe transitif, le nom de la construction absolue est l'<b>objet</b>, pas le sujet : <em>Finito il lavoro, sono uscito</em> (c'est moi qui ai fini ; <em>il lavoro</em> est ce qui a été fini). Avec un intransitif, le sujet peut être le même que celui de la principale : <em>Arrivati a casa, abbiamo cenato</em>. Le participe s'accorde toujours avec ce nom."
       }
     ],
     grammar: {
